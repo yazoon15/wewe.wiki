@@ -16,13 +16,13 @@ Small scale Industries or small business are the type of industries that produce
 # Quality Attribute 
 1.Intuitiveness: The website should be easy to navigate for both the owner and the customers. They should be able to find the information they need quickly and without confusion.
 
-1.Accessibility: The website should be accessible to all users, including those with disabilities. This involves ensuring compatibility with screen readers, providing alternative text for images, and adhering to accessibility standards.
+2.Accessibility: The website should be accessible to all users, including those with disabilities. This involves ensuring compatibility with screen readers, providing alternative text for images, and adhering to accessibility standards.
 
-1.Information Presentation: Information about machines, prices, sizes, and storage spaces should be presented clearly and comprehensively. This includes using clear labels, organized layouts, and providing sufficient details to aid decision-making.
+3.Information Presentation: Information about machines, prices, sizes, and storage spaces should be presented clearly and comprehensively. This includes using clear labels, organized layouts, and providing sufficient details to aid decision-making.
 
 1.Feedback Mechanisms: The website should include a mechanism for customers to provide feedback, as well as displaying testimonials from satisfied clients. This helps build trust and credibility by showing potential customers the positive experiences of others.
 
-1.Performance: The website should load quickly and operate smoothly, without significant delays or errors. This ensures a positive user experience and encourages users to explore further.
+4.Performance: The website should load quickly and operate smoothly, without significant delays or errors. This ensures a positive user experience and encourages users to explore further.
 
 
 
