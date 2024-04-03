@@ -1,3 +1,11 @@
+# table of content 
+
+
+
+
+
+
+
 # Introduction
 
 Small scale Industries or small business are the type of industries that produces goods and services on a small scale. These industries play an important role in the economic development of a country. The owner invests once on machinery, industries, and plants, or take is a lease or hire purchase, In this program , we will explain how to purchase machines and how to supply them.
