@@ -35,6 +35,8 @@ Small scale Industries or small business are the type of industries that produce
 
 5. Security Constraint: The website must adhere to security standards and protocols to protect sensitive information, such as customer data or payment details, from unauthorized access or breaches.
 
+# use case 
+
 
 ![image](https://github.com/yazoon15/wewe/assets/164867480/ffd3c4c3-6b2c-469b-96dc-c1bba7cefccc)
 
