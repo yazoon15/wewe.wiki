@@ -1,4 +1,13 @@
 # table of content 
+- [Introduction](#1-Introduction)
+- [functional requirements](#2-functionalrequirements)
+- [ Quality Attribute ](#3-QualityAttribute)
+- [Actors](#4-Actors)
+- [Constrains](#4-Constrains)
+- [use case ](#5-usecase )
+- [context diagram](#1-contextdiagram)
+
+
 
 
 
@@ -17,9 +26,6 @@ Small scale Industries or small business are the type of industries that produce
 1. The website shall display feedback from satisfied clients to build credibility and trust.
 1.The website must contain the equipment center numbers.
 
-# Actors
-1. The owner
-2. customer
 
 # Quality Attribute 
 1. Intuitiveness: The website should be easy to navigate for both the owner and the customers. They should be able to find the information they need quickly and without confusion.
@@ -31,6 +37,13 @@ Small scale Industries or small business are the type of industries that produce
 4. Feedback Mechanisms: The website should include a mechanism for customers to provide feedback, as well as displaying testimonials from satisfied clients. This helps build trust and credibility by showing potential customers the positive experiences of others.
 
 5. Performance: The website should load quickly and operate smoothly, without significant delays or errors. This ensures a positive user experience and encourages users to explore further.
+
+
+# Actors
+1. The owner :He is responsible for the program and can modify and add to it at any time.
+2. customer :It is the target group and is responsible for purchasing, payment, and search operations.
+3. employee :He receives requests, arranges them, and writes daily reports to the manager.
+
 
 # Constrains
 1. Budget Constraint: The development of the website must adhere to a specific budget allocated for the project. This might limit the choice of technologies, features, or resources available for development.
@@ -46,7 +59,10 @@ Small scale Industries or small business are the type of industries that produce
 # use case 
 
 
-![image](https://github.com/yazoon15/wewe/assets/164867480/ffd3c4c3-6b2c-469b-96dc-c1bba7cefccc)
+![image](https://github.com/yazoon15/wewe/assets/164867480/c05ef992-3098-47b0-9035-2d893f5200e9)
+
+# context diagram 
+![image](https://github.com/yazoon15/wewe/assets/164867480/78f1bfee-6e6f-45d9-9d3e-e8a5ad2e8efd)
 
 
 
