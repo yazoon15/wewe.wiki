@@ -1,13 +1,12 @@
 # table of content 
 - [Introduction](#1-Introduction)
+- [Actors](#4-Actors)
+- [context diagram](#1-contextdiagram)
+- [use case ](#5-usecase )
 - [functional requirements](#2-functionalrequirements)
 - [ Quality Attribute ](#3-QualityAttribute)
-- [Actors](#4-Actors)
 - [Constrains](#4-Constrains)
-- [use case ](#5-usecase )
-- [context diagram](#1-contextdiagram)
-
-
+-
 
 
 
@@ -18,6 +17,28 @@
 # Introduction
 
 Small scale Industries or small business are the type of industries that produces goods and services on a small scale. These industries play an important role in the economic development of a country. The owner invests once on machinery, industries, and plants, or take is a lease or hire purchase, In this program , we will explain how to purchase machines and how to supply them.
+
+
+# Actors
+1. The owner :He is responsible for the program and can modify and add to it at any time.
+2. customer :It is the target group and is responsible for purchasing, payment, and search operations.
+3. employee :He receives requests, arranges them, and writes daily reports to the manager.
+
+
+# context diagram 
+![image](https://github.com/yazoon15/wewe/assets/164867480/78f1bfee-6e6f-45d9-9d3e-e8a5ad2e8efd)
+
+
+# use case 
+
+
+![image](https://github.com/yazoon15/wewe/assets/164867480/c05ef992-3098-47b0-9035-2d893f5200e9)
+
+
+
+
+
+
 
 # functional requirements
 1. The website shall display a gallery of high-quality images showcasing the photographer's work.
@@ -39,10 +60,6 @@ Small scale Industries or small business are the type of industries that produce
 5. Performance: The website should load quickly and operate smoothly, without significant delays or errors. This ensures a positive user experience and encourages users to explore further.
 
 
-# Actors
-1. The owner :He is responsible for the program and can modify and add to it at any time.
-2. customer :It is the target group and is responsible for purchasing, payment, and search operations.
-3. employee :He receives requests, arranges them, and writes daily reports to the manager.
 
 
 # Constrains
@@ -55,16 +72,6 @@ Small scale Industries or small business are the type of industries that produce
 4. Resource Constraint: Limitations in terms of available human resources, such as developers, designers, or content creators, can impact the development timeline and scope of the project.
 
 5. Security Constraint: The website must adhere to security standards and protocols to protect sensitive information, such as customer data or payment details, from unauthorized access or breaches.
-
-# use case 
-
-
-![image](https://github.com/yazoon15/wewe/assets/164867480/c05ef992-3098-47b0-9035-2d893f5200e9)
-
-# context diagram 
-![image](https://github.com/yazoon15/wewe/assets/164867480/78f1bfee-6e6f-45d9-9d3e-e8a5ad2e8efd)
-
-
 
 
 
