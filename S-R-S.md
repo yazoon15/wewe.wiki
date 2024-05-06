@@ -28,7 +28,7 @@ Small scale Industries or small business are the type of industries that produce
 # context diagram 
 ![image](https://github.com/yazoon15/wewe/assets/164867480/9898d7b2-8a07-4ae5-9bc8-f7e6bf2b2423)
 
-
+# use case
 
 ![image](https://github.com/yazoon15/wewe/assets/164867480/c05ef992-3098-47b0-9035-2d893f5200e9)
 
