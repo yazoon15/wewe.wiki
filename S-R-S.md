@@ -34,10 +34,9 @@ Small scale Industries or small business are the type of industries that produce
 ![image](https://github.com/yazoon15/wewe/assets/164867480/389858a2-e050-44b8-ac13-4509eababb3f)
 
 # Use case specification 
-![image](https://github.com/yazoon15/wewe/assets/164867480/f77544fc-bd8a-4631-85f4-57d712264232)
 
 
-| use case : show system details |
+|use case : show system details|
 ---|---
 |id : 1|
 
