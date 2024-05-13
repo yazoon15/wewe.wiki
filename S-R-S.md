@@ -45,10 +45,12 @@ Small scale Industries or small business are the type of industries that produce
 |preconditions : None|
 |main flow : 
  1.the use case start when customer "search item". 
- 2. the system display a web page showing the item. |
+ 2. the system display a web page showing the item.
+ |
 |postconditions : 
  1.the system has displayed the company details.
- 2.the system has displayed special offers .|
+ 2.the system has displayed special offers .
+|
 |Alternative flows : None|    
 
 
