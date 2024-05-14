@@ -96,8 +96,8 @@ Small scale Industries or small business are the type of industries that produce
  2.Responding to customer inquiries.
  3.Orders are received and arranged.|
 |postconditions : 
- 1.Confirmation messages at every stage.
- 2.Offers notifications.|
+ 1.Show different colors when editing and adding operations are completed.
+ 2.THE system has played background music.|
 |Alternative flows : None|    
 
 
