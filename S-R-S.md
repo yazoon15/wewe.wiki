@@ -101,6 +101,22 @@ Small scale Industries or small business are the type of industries that produce
 |Alternative flows : None|    
 
 
+|use case : make offer |
+|----------------|
+|id : 3|
+|Brief description : Special offers on items   |
+|primary Actors : admin  |
+|secondary Actors : None |
+|preconditions : None|
+|main flow :
+ 1.The system responds to modification and change orders issued by the administrator.
+ 2.Offers on items are activated by the administrator.|
+|postconditions : 
+ 1.the system has displayed all details .
+ 2.the system has displayed the company details .|
+|Alternative flows : None|    
+
+
 # functional requirements
 1. The website shall display a gallery of high-quality images showcasing the photographer's work.
 1. The website must display the prices of all machines.
