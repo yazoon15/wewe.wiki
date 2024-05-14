@@ -10,7 +10,7 @@
 
 # Introduction 
 
-purpose 
+##purpose 
 The purpose of this documentation is to provide a comprehensive guide for the owner, customers, and employees involved in the program for purchasing machines for small-scale industries or businesses. It aims to outline the functional requirements, quality attributes, actors, and constraints of the program. Additionally, it serves as a reference for the development of the website, ensuring that all stakeholders understand their roles and responsibilities, as well as the features and specifications of the website.
 
 
