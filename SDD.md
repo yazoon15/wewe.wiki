@@ -16,8 +16,15 @@ The purpose of this documentation is to provide a comprehensive guide for the ow
 
 scope 
 
-Selling factory machines is an innovative online platform to revolutionize the way people discover, buy, and interact with future factory machines. Its scope includes providing an experience for all users to learn about future machines.
+"Selling factory machines" is an innovative online platform to revolutionize the way people discover, buy, and interact with future factory machines. Its scope includes providing an experience for all users to learn about future machines.
 
+# System Architecture
+ 
+overview 
+
+The system architecture of our website is designed to provide a strong, scalable platform, facilitate user interactions, and ensure smooth navigation through the application to choose the best machines.
+
+components
 
 
 
