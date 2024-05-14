@@ -67,6 +67,23 @@ Small scale Industries or small business are the type of industries that produce
  3.The rating of the items is shown under each picture.|
 |Alternative flows : None|    
 
+|use case : payment operation|
+|----------------|
+|id : 1|
+|Brief description : Payment process after the user selects his orders  |
+|primary Actors : customer |
+|secondary Actors : None |
+|preconditions : None|
+|main flow :
+ 1.The user chooses the payment method that suits him (cash/visa).
+ 2.The system asks the user to enter information to confirm the payment process.
+ 3. If the process fails, the system allows you to repeat the process.|
+|postconditions : 
+ 1.During selection, unique ads are highlighted.
+ 2.Items are ordered by highest price.
+ 3.The rating of the items is shown under each picture.|
+|Alternative flows : None|    
+
 
 # functional requirements
 1. The website shall display a gallery of high-quality images showcasing the photographer's work.
