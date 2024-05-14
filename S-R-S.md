@@ -77,11 +77,10 @@ Small scale Industries or small business are the type of industries that produce
 |main flow :
  1.The user chooses the payment method that suits him (cash/visa).
  2.The system asks the user to enter information to confirm the payment process.
- 3. If the process fails, the system allows you to repeat the process.|
+  2.1 If the process fails, the system allows you to repeat the process.|
 |postconditions : 
- 1.During selection, unique ads are highlighted.
- 2.Items are ordered by highest price.
- 3.The rating of the items is shown under each picture.|
+ 1.Confirmation messages at every stage.
+ 2.Offers notifications.|
 |Alternative flows : None|    
 
 
