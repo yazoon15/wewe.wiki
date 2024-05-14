@@ -86,7 +86,7 @@ Small scale Industries or small business are the type of industries that produce
 
 |use case : product in website |
 |----------------|
-|id : 1|
+|id : 2|
 |Brief description : add product and update price  |
 |primary Actors : employee |
 |secondary Actors : None |
