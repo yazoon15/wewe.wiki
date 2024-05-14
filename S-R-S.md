@@ -116,6 +116,23 @@ Small scale Industries or small business are the type of industries that produce
  2.the system has displayed the company details .|
 |Alternative flows : None|    
 
+|use case : Report  |
+|----------------|
+|id : 3|
+|Brief description : make a reporting    |
+|primary Actors : admin  |
+|secondary Actors : None |
+|preconditions : None|
+|main flow :
+ 1.The system made a report
+  1.1 when the a admin request Accounting report  .
+  1.2 when the a admin request Monthly sales report.
+ 2.Print reports.|
+|postconditions : 
+ 1.the system can Print color reports .
+ 2.the system has played background music  .|
+|Alternative flows : None|    
+
 
 # functional requirements
 1. The website shall display a gallery of high-quality images showcasing the photographer's work.
