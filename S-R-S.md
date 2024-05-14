@@ -51,6 +51,21 @@ Small scale Industries or small business are the type of industries that produce
  2.the system has displayed special offers .|
 |Alternative flows : None|    
 
+|use case : select item|
+|----------------|
+|id : 1|
+|Brief description : the customer select the item  |
+|primary Actors : customer |
+|secondary Actors : None |
+|preconditions : None|
+|main flow :
+ 1.when the customer search on item the system  displays the available item .
+ 2.The user chooses the category he is looking for.|
+|postconditions : 
+ 1.During selection, unique ads are highlighted.
+ 2.Items are ordered by highest price.
+ 3.The rating of the items is shown under each picture.|
+|Alternative flows : None|    
 
 
 # functional requirements
