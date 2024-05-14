@@ -84,6 +84,23 @@ Small scale Industries or small business are the type of industries that produce
 |Alternative flows : None|    
 
 
+|use case : product in website |
+|----------------|
+|id : 1|
+|Brief description : add product and update price  |
+|primary Actors : employee |
+|secondary Actors : None |
+|preconditions : None|
+|main flow :
+ 1.Items are added by employees.
+ 2.Responding to customer inquiries.
+ 3.Orders are received and arranged.|
+|postconditions : 
+ 1.Confirmation messages at every stage.
+ 2.Offers notifications.|
+|Alternative flows : None|    
+
+
 # functional requirements
 1. The website shall display a gallery of high-quality images showcasing the photographer's work.
 1. The website must display the prices of all machines.
