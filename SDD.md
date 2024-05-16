@@ -25,7 +25,7 @@ overview
 The system architecture of our website is designed to provide a strong, scalable platform, facilitate user interactions, and ensure smooth navigation through the application to choose the best machines.
 
 components
-![image](https://github.com/yazoon15/wewe/assets/164867480/d3dd02fc-c58f-42f3-bbf7-d617c8655c47)
+![image](https://github.com/yazoon15/wewe/assets/164867480/3b86a265-5538-4b20-812c-3ceb2f8a6057)
 
 
 
